@@ -25,6 +25,16 @@ You have to be on a Linux environment, and have `sudo` access.
     sudo ./bin/release/ft_nmap --help
     ```
 
+## Dependencies
+### Libpcap-dev
+`sudo apt install libpcap-dev`
+
+## Resources
+- https://nmap.org
+- https://github.com/nmap/nmap
+- https://nmap.org/book/man.html
+
+
 ## Troubleshoot ( 42 VM )
 
 1. Install a Linux VM : https://www.osboxes.org/linux-mint/
