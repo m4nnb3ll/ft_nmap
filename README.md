@@ -1,6 +1,6 @@
 # Ft Nmap
 
-FtNmap is a minimal implementation of the `nmap` tool, supporting multiple addresses, ports, and scans types.
+FtNmap is a reimplementation of `Nmap` in C, supporting multiple addresses, ports, and scans types.
 It supports the usage of multiple threads to improve performance and the `pcap` library to handle scan responses.
 
 ## Requirements
